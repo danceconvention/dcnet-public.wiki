@@ -3,13 +3,15 @@
 * [Конфигурация мероприятия](Конфигурация-мероприятия)
 * [Конфигурация конкурсов](Конфигурация-конкурсов)
 * [Онлайн-платежи](Онлайн-платежи)
+* [Управление мероприятием](Управление-мероприятием)
 * [Судейство конкурсов и расчет результатов](Судейство-конкурсов)
 
 ***
 
-Here you will find system documentation for promoters.
+This section contains system documentation for promoters.
 
-* [Event configuration]
-* [Contest configuration]
-* [Online payments]
-* [Contest scoring]
+* [Event configuration](Event-configuration)
+* [Contest configuration](Contest-configuration)
+* [Online payments](Online-payments)
+* [Event runtime](Event-runtime)
+* [Contest scoring](Contest-scoring)
