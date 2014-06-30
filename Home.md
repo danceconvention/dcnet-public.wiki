@@ -1,4 +1,4 @@
-# Для промоутеров
+### Для промоутеров
 
 * [Конфигурация мероприятия](Конфигурация-мероприятия)
 * [Конфигурация конкурсов](Конфигурация-конкурсов)
@@ -6,13 +6,13 @@
 * [Управление мероприятием](Управление-мероприятием)
 * [Судейство конкурсов и расчет результатов](Судейство-конкурсов)
 
-# Для разработчиков
+### Для разработчиков
 
 * [danceConvention.net API](REST-API)
 
 ***
 
-# Documentation for promoters
+### Documentation for promoters
 
 * [Event configuration](Event-configuration)
 * [Contest configuration](Contest-configuration)
@@ -20,6 +20,6 @@
 * [Event runtime](Event-runtime)
 * [Contest scoring](Contest-scoring)
 
-# Documentation for developers
+### Documentation for developers
 
 * [danceConvention.net API](REST-API)
