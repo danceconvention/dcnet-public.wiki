@@ -30,3 +30,10 @@ Returns list of signed-up leaders or followers for a given contest. Note that yo
 * https://danceconvention.net/eventdirector/rest/eventinfo/signups/{contestId}/couples
 
 Returns list of couples for a given contest.
+
+### Lists of leaders and followers looking for a partner
+
+* https://danceconvention.net/eventdirector/rest/eventinfo/signups/{contestId}/seeking/leaders
+* https://danceconvention.net/eventdirector/rest/eventinfo/signups/{contestId}/seeking/follows
+
+Returns lists of leaders or followers that have set 'looking for a partner' flag in their signup information.
