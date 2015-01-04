@@ -9,6 +9,7 @@
 ### Для разработчиков
 
 * [danceConvention.net API](REST-API)
+* [Regression Tests Plan](Regression-Tests)
 
 ***
 
