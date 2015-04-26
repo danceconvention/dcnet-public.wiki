@@ -30,6 +30,14 @@ Every staff person on the Fast Track should have STAFF_REGDESK permission for th
 On the Normal Track staff performs changes in the system if necessary and may receive payments as well.
 
 ### Self Registration
-You can switch on **Kiosk Registration Mode** so those who did not pre-register will have an opportunity to register themselves and avoid waisting time of registration desk staff. Then they may proceed to the **Fast Track**
+You can switch on **Kiosk Registration Mode** so those who did not pre-register will have an opportunity to register themselves and thus will not require attention of registration desk staff. Then they may proceed to the **Fast Track**
+
+To use Self Registration you need a number of notebooks/tablets publicly available to customers at registration location. Those devices should have a browser with special URL opened and decent Internet connection.
 
 # Contests
+
+For fast competition management we **strongly recommend** using system-generated bib numbers with QR codes. It takes about 5 to check in competitor using QR code scanner. So for huge divisions like Novice it can really make your life a lot easier.
+
+All persons responsible for contest check-in must have iOS devices with danceConvention.net app installed and STAFF_CONTEST_CHECKIN permission granted.
+
+If you decide not to use QR code check-in, you may print out check-in sheet from the system and check competitors in manually.
