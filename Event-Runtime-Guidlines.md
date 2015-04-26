@@ -22,7 +22,14 @@ The following items are **required** at registration desk.
 
 Every staff person at fast track should use iOS device with danceConvention.net mobile app. Mobile app allows staff to locate registration (either by last/fist name or QR code), check pending amount, receive cash and record this amount in the system.
 
+Every staff person on the Fast Track should have STAFF_REGDESK permission for the event.
+
 ### Normal Track
+**Normal Track** is managed by registration staff with notebooks (of course they should have relevant staff access to the event, at least STAFF_REGDESK).
+
+On the Normal Track staff performs changes in the system if necessary and may receive payments as well.
+
 ### Self Registration
+You can switch on **Kiosk Registration Mode** so those who did not pre-register will have an opportunity to register themselves and avoid waisting time of registration desk staff. Then they may proceed to the **Fast Track**
 
 # Contests
