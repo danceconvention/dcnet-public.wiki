@@ -10,17 +10,17 @@ The following items are **required** at registration desk.
 * normal paper
 * thick/laminated paper for bib numbers
 * 1-2 notebooks
-* iOS devices (either iPhone or iPad) equipped with cameras for all registration desk staff without computers with [danceConvention.net](https://itunes.apple.com/us/app/danceconvention.net/id896174352)  mobile app installed
+* iOS devices (either iPhone or iPad) equipped with cameras for all registration desk staff without computers with [danceConvention.net mobile app](https://itunes.apple.com/us/app/danceconvention.net/id896174352) installed
 * additional notebooks or tablets available to customers if you allow self-registration at the event
 
 ## Process description
 ### Fast Track
-**Fast Track** is used for already pre-registered customers. Those who manage fast track should usually split alphabetically, for example.
+**Fast Track** is used for already pre-registered customers **without performing any change to their registration**. Those who manage fast track should usually split alphabetically, for example.
  * Person A handles customers with last names beginning with A-I
  * Person B handles customers with last names beginning with J-P
  * Person C handles customers with last names beginning with R-Z
 
-Every staff person at fast track should have iOS device (iPhone/iPad) with danceConvention.net mobile app installed.
+Every staff person at fast track should use iOS device with danceConvention.net mobile app. Mobile app allows staff to locate registration (either by last/fist name or QR code), check pending amount, receive cash and record this amount in the system.
 
 ### Normal Track
 ### Self Registration
