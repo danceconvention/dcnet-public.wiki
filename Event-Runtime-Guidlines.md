@@ -10,7 +10,7 @@ The following items are **required** at registration desk.
 * normal paper
 * thick/laminated paper for bib numbers
 * 1-2 notebooks
-* iOS devices (either iPhone or iPad) equipped with cameras for all registration desk staff without computers with [https://itunes.apple.com/us/app/danceconvention.net/id896174352](danceConvention.net) mobile app installed
+* iOS devices (either iPhone or iPad) equipped with cameras for all registration desk staff without computers with (https://itunes.apple.com/us/app/danceconvention.net/id896174352)[danceConvention.net] mobile app installed
 * additional notebooks or tablets available to customers if you allow self-registration at the event
 
 ## Process description
