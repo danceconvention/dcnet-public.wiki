@@ -19,7 +19,7 @@
 * [Contest configuration](Contest-configuration)
 * [Online payments](Online-payments)
 * [Event runtime](Event-runtime)
-* [Contest scoring](Contest-scoring)
+* [Contest scoring](Contest-Scoring-Guidlines)
 
 ### Documentation for developers
 
