@@ -21,6 +21,8 @@ In general, you **SHOULD** observe the following procedure.
 * After the round is finished, enter scores and calculate callbacks (for prelims) or placements (for finals).
 * If there are any ties, consult Head Judge about ties resolution.
 * After everything is resolved, print out Callbacks Sheet, finish current round and proceed to the next one, starting with printing MC announce and judging sheets. For the final round, print out relative placement scores and verify them with Head Judge.
+* If you need to add dancers from the previous round to the next round manually (for example when one of callbacks didn't show up) you can do that by pressing "arrow" buttons on the right. But those buttons are disabled until you finish previous round (**Finish Round** button).
+* If you need to remove dancers from the current round, you can do that using **Edit Competitors** button before scoring.
 
 ## Entering Scores
 
