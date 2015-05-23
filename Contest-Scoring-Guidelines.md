@@ -48,4 +48,19 @@ Most likely, when scoring preliminary rounds, you are going to have ties. This i
 
 General strategy here is to find at least one **natural break**. Natural break occurs between two dancers/couples with **different** normalized scores. 
 
-Tie example: ![Tie Example](http://monosnap.com/image/7qbkjY94EK1FHsjo9gx7LbhCcHPuR3.png)
+Tie example (initial setup is **8 callbacks** and **2 alternates**): ![Tie Example](http://monosnap.com/image/7qbkjY94EK1FHsjo9gx7LbhCcHPuR3.png)
+
+Ties occur between #8 and #9-10 (normalized score 6.24). Natural breaks occur between #7 and #8, then between #10 and #11, then between #13 and #14. Your choices there:
+* 7 callbacks with no alternates
+* 7 callbacks with 3 alternates
+* 10 callbacks with no alternates
+* 10 callbacks with 3 alternates
+
+You set callbacks/alternates overrides via callbacks/alternates override control: ![Callback/Alt override](http://monosnap.com/image/nqHKMy7iaFPBuDjVTSl6hSzEBJ1xxb.png)
+
+After setting this to 7/0 you have your ties resolved.
+
+This algorithm might be tricky when in Jack-N-Jills you have natural breaks for Leaders and Followers at different positions (which is very likely to happen for huge divisions like Novice Jack-N-Jill). In this case, you **MAY** leave ties for either Leaders or Followers unresolved. Tie between Alternates and Non-Callbacks is generally more acceptable than a tie between Callbacks and Alternates.
+
+Another option you have at your disposal is including Head Judge scores into consideration (there's a separate toggle **Consider Head Judge Scores**). By default, Head Judge scores are not included (unless Head Judge is explicitly specified on the lineup for a particular round).
+
