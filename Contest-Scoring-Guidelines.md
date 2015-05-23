@@ -6,6 +6,7 @@ This document contains important information about competitions runtime processe
 ### Data Consistency
 * All competitors supposed to enter competitions **MUST** have their registrations in a state allowing contest entrance (APPROVED or PAID). Use **Stats/Search** interface to detect any signups in **UNCONFIRMED** or **REGISTERED** state and fix them **BEFORE** competition.
 * For Strictly/Routine divisions all couples **MUST** be consistent (that is, contest registrations should be properly linked to each other). Use **Competitors/Couples** interface to check for inconsistent couples and fix them **BEFORE** competition.
+
 ### Setup
 * It is **RECOMMENDED** to have scoresperson desk in the ballroom so he/she remains in direct contact with the head judge and able to monitor the competition process closely.
 * Scoresperson desk **MUST** have proper lighting (to quickly read score sheets).
@@ -13,11 +14,38 @@ This document contains important information about competitions runtime processe
 * Backup Internet connection **MUST** be configured before competitions to easily switch connection when/if primary network connection fails.
 
 ## Workflow
-
-Generally, when using danceConvention.net, you should observe the following procedure.
+In general, you **SHOULD** observe the following procedure.
+* Start contest check-in and perform the check-in. You may use mobile phones and QR code scan (recommended), or print out check-in sheets and check competitors in manually. **DON'T TRY TO SAVE TIME ON CHECK-INS**. Proper check-in ensures that everything runs smoothly later.
+* After check-in is completed, print out MC Announce and Judging Sheets for prelims round. Those who have missed check-in **SHOULD NOT** be permitted to dance (this decision is left to promoter's discretion, but adding dancers to already running preliminary round significantly complicates scores input).
+* Call out dancers in the order given by MC Announce Sheet. If genders are uneven and you have for example to add leaders from the first heat to the last one, you **SHOULD NOT** allow judges to append them to the end of scoring sheets with a different score marks. 
+* After the round is finished, enter scores and calculate callbacks (for prelims) or placements (for finals).
+* If there are any ties, consult Head Judge about ties resolution.
+* After everything is resolved, print out Callbacks Sheet, finish current round and proceed to the next one, starting with printing MC announce and judging sheets. For the final round, print out relative placement scores and verify them with Head Judge.
 
 ## Entering Scores
 
-## Calculating
+### Preliminary rounds
+
+* For prelims, 1 stands for YES, 2 stands for ALT and 3 stand for NO. If the field is skipped using TAB key, it's automatically populated with NO. For ALT scores you may enter rankings - 2.1 stands for ALT1, 2.2 for ALT2 and so on.
+* When you enter the scores, you have a floating window on the right side that shows current judge score stats.
+* After entering all scores press Save, then press Calculate.
+* For separated scoring for each gender (JnJ prelims, ProAm contests) you need to repeat this for both Leaders and Followers
+
+### Final rounds
+
+* Enter scores from each judge (info panel on the right will detect consistency errors instantly)
+* Press Calculate once you are done
+* Resolve ties with the Head Judge if there are any
 
 ## Adjusting Preliminary Rounds
+
+Most likely, when scoring preliminary rounds, you are going to have ties. This is normal, especially when panel is not fully agree on several aspects/criteria.
+
+**Tie** in preliminary round means that normalized scores (shown on the right of scores form) matches either:
+* For couples/dancers automatically assigned CALLBACK status (green) and ALT status (blue).
+* For couples/dancers automatically assigned ALT status (blue) and NO status (black/white)
+* Both of the above.
+
+General strategy here is to find at least one **natural break**. Natural break occurs between two dancers/couples with **different** normalized scores. 
+
+Tie example: ![Tie Example](http://monosnap.com/image/7qbkjY94EK1FHsjo9gx7LbhCcHPuR3.png)
