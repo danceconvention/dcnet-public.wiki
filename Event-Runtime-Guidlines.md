@@ -37,7 +37,7 @@ To use Self Registration you need a number of notebooks/tablets publicly availab
 
 # Contests
 
-For fast competition management we **strongly recommend** using system-generated bib numbers with QR codes. It takes about 5 to check in competitor using QR code scanner. So for huge divisions like Novice it can really make your life a lot easier.
+For fast competition management we **strongly recommend** using system-generated bib numbers with QR codes. It takes about 5 seconds to check in competitor using QR code scanner. So for huge divisions like Novice it can really make your life a lot easier.
 
 All persons responsible for contest check-in must have iOS devices with danceConvention.net app installed and STAFF_CONTEST_CHECKIN permission granted.
 
