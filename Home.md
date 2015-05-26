@@ -1,10 +1,7 @@
 ### Documentation for promoters
 
-* [Event runtime](Event-Runtime-Guidelines)
-* [Contest scoring](Contest-Scoring-Guidelines)
-* [Event configuration](Event-configuration)
-* [Contest configuration](Contest-configuration)
-* [Online payments](Online-payments)
+* [Event Runtime Guidelines](Event-Runtime-Guidelines)
+* [Contest Scoring Guidelines](Contest-Scoring-Guidelines)
 
 ### Documentation for developers and QA
 
