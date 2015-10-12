@@ -66,3 +66,6 @@ This algorithm might be tricky when in Jack-N-Jills you have natural breaks for 
 
 Another option you have at your disposal is including Head Judge scores into consideration (there's a separate toggle **Consider Head Judge Scores**). By default, Head Judge scores are not included (unless Head Judge is explicitly specified on the lineup for a particular round).
 
+### Manual callbacks
+
+In some circumstances you can manually mark competitors for callbacks. You can do that using callback buttons in the right column. Manual callbacks must be set **before** the round is finished. Manual callback button is enabled only for competitors automatically scored as Alternative or Non-callback.
