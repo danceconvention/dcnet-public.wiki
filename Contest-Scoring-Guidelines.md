@@ -68,4 +68,4 @@ Another option you have at your disposal is including Head Judge scores into con
 
 ### Manual callbacks
 
-In some circumstances you can manually mark competitors for callbacks. You can do that using callback buttons in the right column. Manual callbacks must be set **before** the round is finished. Manual callback button is enabled only for competitors automatically scored as Alternative or Non-callback.
+In some circumstances you may want to mark competitors for callbacks  manually. You can do that using callback buttons in the right column. Manual callbacks must be set **before** the round is finished. Manual callback button is enabled only for competitors automatically scored as Alternative or Non-callback.
