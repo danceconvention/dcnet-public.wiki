@@ -30,10 +30,11 @@ Every staff person on the Fast Track should have STAFF_REGDESK permission for th
 
 On the Normal Track staff performs changes in the system if necessary and may receive payments as well.
 
-### Self Registration
-You can switch on **Kiosk Registration Mode** so those who did not pre-register will have an opportunity to register themselves and thus will not require attention of registration desk staff. Then they may proceed to the **Fast Track**
+### Event check-in
 
-To use Self Registration you need a number of notebooks/tablets publicly available to customers at registration location. Those devices should have a browser with special URL opened and decent Internet connection.
+There's **Checked In** menu item on registration status dropdown menu. Selecting this item marks customer as "attended", so you can keep track of those actually present at the event. Carefully checking in all attendees helps to sort out "no-show" cases for competitions and gives you actual up-to-date statistics.
+
+If you receive and record any kind of payment during the event (i.e. between event start and end dates), "attended" flag will be turned on for this customer automatically: system assumes that receiving payment during the event naturally means that customer is there.
 
 # Contests
 
