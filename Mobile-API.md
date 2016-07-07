@@ -76,9 +76,16 @@ Retrieve event signup information
 }
 ```
 ## Update signup state
+Update signup state (check `availableStateTransitions` for registration for eligible values)
+* Endpoint: `POST /eventdirector/rest/mobile/event/{event_id}/signup/{user_id}/state
+* Contents: `{ targetState: "STATE_NAME" }`
+* Response: event signup info (see above)
 ## Update attendance status
-## Record payment
-
+Toggle attendance status for specified user (attended/not attended). Doesn't require any input.
+* Endpoint: `POST /eventdirector/rest/mobile/event/{event_id}/signup/{user_id}/toggleattendance
+* Contents: none
+* Response: event signup info (see above)
+## Record payment 
 # Competitions
 ## Get competitions list
 ## Checkin competitor for specific contest
