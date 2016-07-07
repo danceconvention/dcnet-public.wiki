@@ -13,6 +13,17 @@ Note: you can also use `dcnetauth` cookie directly from response headers.
 
 # User information
 ## Profile
+* Endpoint: `GET /eventdirector/rest/mobile/profile`
+* Response: ```json
+{
+    "id": 123,
+    "firstName": "Darth",
+    "lastName": "Vader",
+    "email": "darthvader@deathstar.com",
+    "role": "ADMIN",
+    "preferredLang": "en"
+}
+```
 ## Events
 
 # Event registration
