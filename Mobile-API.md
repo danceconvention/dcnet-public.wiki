@@ -5,7 +5,7 @@ All mobile endpoints (except auth endpoint) require authenticated session. To se
 # Authentication
 
 ## Authenticate using cleartext password
-* Endpoint: `POST /rest/mobile/auth`
+* Endpoint: `POST /eventdirector/rest/mobile/auth`
 * Contents: `{ username: "username", password: "password" }`
 * Response: `{ sessionId: "sessionId", role: "auth_role" }`
 
