@@ -27,6 +27,22 @@ Currently active user profile
 }
 ```
 ## Events
+Dance events available to active user (i.e. user is either registered for the event, or owns event, or has staff permissions for the event).
+* Endpoint: `GET /eventdirector/rest/mobile/events`
+* Response
+```json
+[
+    {
+        "id": 12345678,
+        "name": "WCS & Zouk Champs 2017",
+        "startDate": "2017-02-23T00:00:00.000+0000",
+        "endDate": "2017-02-27T00:00:00.000+0000",
+        "websiteUrl": "http://event.website.url/",
+        "description": "Event description",
+        "location": "Event location",
+        "currency": "RUB"
+    },
+```
 
 # Event registration
 ## Event permissions
