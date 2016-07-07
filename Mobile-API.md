@@ -82,13 +82,21 @@ Update signup state (check `availableStateTransitions` for registration for elig
 * Response: event signup info (see above)
 ## Update attendance status
 Toggle attendance status for specified user (attended/not attended). Doesn't require any input.
-* Endpoint: `POST /eventdirector/rest/mobile/event/{event_id}/signup/{user_id}/toggleattendance
+* Endpoint: `POST /eventdirector/rest/mobile/event/{event_id}/signup/{user_id}/toggleattendance`
 * Contents: none
 * Response: event signup info (see above)
 ## Record payment 
+Record payment for participant
+* Endpoint: `POST /eventdirector/rest/mobile/event/{event_id}/payment`
+* Contents: `{ eventId: 12345, participantId: 34876234, paymentAmount: 1234.56, comment: "comment" }`
+* Response: event signup info (see above)
 # Competitions
 ## Get competitions list
-## Checkin competitor for specific contest
-## Checkin competitor for all available contests
+Get list of available competitions
 ## Retrieve competitors list for specific contest
+Retrieve list of competitors for specified competition
+## Checkin competitor for specific contest
+Check in specified participant for the competition
+## Checkin competitor for all available contests
+Check in specified participant for all all competitions currently in "check-in" state
 ## Search for competitor
