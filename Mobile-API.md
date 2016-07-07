@@ -98,8 +98,25 @@ Record payment for participant
 # Competitions
 ## Get competitions list
 Get list of available competitions
-* Endpoint:
+* Endpoint: `GET /eventdirector/rest/mobile/event/{event_id}/contests`
 * Response:
+```json
+[
+    {
+        "id": 541441,
+        "name": "WSDC Novice WCS Jack-N-Jill",
+        "divisionType": "RANDOM_PARTNER",
+        "eventId": 541940
+    },
+    {
+        "id": 541442,
+        "name": "WSDC Intermediate WCS Jack-N-Jill",
+        "divisionType": "RANDOM_PARTNER",
+        "eventId": 541940
+    },
+...
+]
+```
 
 ## Retrieve competitors list for specific contest
 Retrieve list of competitors for specified competition
