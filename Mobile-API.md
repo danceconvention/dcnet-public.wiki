@@ -13,6 +13,7 @@ Note: you can also use `dcnetauth` cookie directly from response headers.
 
 # User information
 ## Profile
+Currently active user profile
 * Endpoint: `GET /eventdirector/rest/mobile/profile`
 * Response: 
 ```json
