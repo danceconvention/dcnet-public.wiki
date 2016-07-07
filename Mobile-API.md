@@ -195,13 +195,13 @@ Retrieve list of competitors for specified competition
 
 ## Checkin competitor for specific contest
 Check in specified participant for the competition. Returns contest entrance information.
-* Endpoint: `POST /eventdirector/rest/mobile/event/{event_id}/contest/{contest_id}/checkin 
+* Endpoint: `POST /eventdirector/rest/mobile/event/{event_id}/contest/{contest_id}/checkin`
 * Contents: `{ participantId: 12345, bibNumber: 234, checkinAll: true }`
 * Response: `{ bibNumber: 234, entranceId: 7892340, participantName: "Firstname Lastname" }`
 * Note: `checkinAll` parameter is ignored; there's another endpoint for checkin in for all available competitions.
 
 ## Checkin competitor for all available contests
 Check in specified participant for all all competitions currently in "check-in" state
-* Endpoint: `POST /eventdirector/rest/mobile/event/{event_id}/activecontests/checkin
+* Endpoint: `POST /eventdirector/rest/mobile/event/{event_id}/activecontests/checkin`
 * Contents: same as above
 * Response: array of contest entrances checked in.
