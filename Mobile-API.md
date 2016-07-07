@@ -46,6 +46,9 @@ Dance events available to active user (i.e. user is either registered for the ev
 
 # Event registration
 ## Event permissions
+Retrieve an array of event permission for current user
+* Endpoint: `GET/eventdirector/rest/mobile/event/{event_id}/permissions`
+* Response: `[ { permission: "EVENT_OWNER" }, ... ]`
 ## Search for registration
 ## Event signup information
 ## Update signup state
