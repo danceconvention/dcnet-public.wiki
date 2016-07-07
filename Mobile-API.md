@@ -49,8 +49,32 @@ Dance events available to active user (i.e. user is either registered for the ev
 Retrieve an array of event permission for current user
 * Endpoint: `GET/eventdirector/rest/mobile/event/{event_id}/permissions`
 * Response: `[ { permission: "EVENT_OWNER" }, ... ]`
+
 ## Search for registration
+Search for registration
 ## Event signup information
+Retrieve event signup information
+* Endpoint: `GET /eventdirector/rest/mobile/event/{event_id}/signup/{user_id}`
+* Response:
+```json
+{
+    "eventId": 12345,
+    "participantId": 789109,
+    "bibNumber": 666,
+    "participantName": "Firstname Lastname",
+    "amountPaid": 220,
+    "amountOwed": 0,
+    "amountInvoiced": 220,
+    "selectedPass": "Weekend Pass [RUB 270.00]",
+    "contestSignups": [],
+    "availableStateTransitions": [
+        "APPROVED",
+        "CANCELLED"
+    ],
+    "status": "PAID",
+    "attended": false
+}
+```
 ## Update signup state
 ## Update attendance status
 ## Record payment
