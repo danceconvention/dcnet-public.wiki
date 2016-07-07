@@ -1,0 +1,31 @@
+# General
+
+All mobile endpoints (except auth endpoint) require authenticated session. To set up authenticated session you need to obtain session token and pass it using `dcnetauth` cookie.
+
+# Authentication
+
+## Authenticate using cleartext password
+* Endpoint: `POST /rest/mobile/auth`
+* Contents: `{ username: "username", password: "password" }`
+* Response: `{ sessionId: "sessionId", role: "auth_role" }`
+
+Note: you can obtain also use `dcnetauth` cookie directly from response headers.
+
+# User information
+## Profile
+## Events
+
+# Event registration
+## Event permissions
+## Search for registration
+## Event signup information
+## Update signup state
+## Update attendance status
+## Record payment
+
+# Competitions
+## Get competitions list
+## Checkin competitor for specific contest
+## Checkin competitor for all available contests
+## Retrieve competitors list for specific contest
+## Search for competitor
