@@ -9,7 +9,7 @@ All mobile endpoints (except auth endpoint) require authenticated session. To se
 * Contents: `{ username: "username", password: "password" }`
 * Response: `{ sessionId: "sessionId", role: "auth_role" }`
 
-Note: you can obtain also use `dcnetauth` cookie directly from response headers.
+Note: you can also use `dcnetauth` cookie directly from response headers.
 
 # User information
 ## Profile
