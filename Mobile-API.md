@@ -52,6 +52,8 @@ Retrieve an array of event permission for current user
 
 ## Search for registration
 Search for registration
+* Endpoint: `GET /eventdirector/rest/mobile/event/{event_id}/search?q=search_text`
+* Response: array of event signups (see below)
 
 ## Event signup information
 Retrieve event signup information
@@ -67,7 +69,44 @@ Retrieve event signup information
     "amountOwed": 0,
     "amountInvoiced": 220,
     "selectedPass": "Weekend Pass [RUB 270.00]",
-    "contestSignups": [],
+    "contestSignups": [
+            {
+                "contestId": 541441,
+                "contestName": "WSDC Novice WCS Jack-N-Jill",
+                "partnerName": null,
+                "participantId": 459923,
+                "eventId": 541940,
+                "divisionType": "RANDOM_PARTNER",
+                "role": "FOLLOWER"
+            },
+            {
+                "contestId": 541444,
+                "contestName": "Novice WCS Strictly Swing",
+                "partnerName": "James Patrick",
+                "participantId": 459923,
+                "eventId": 541940,
+                "divisionType": "OPEN_COUPLE",
+                "role": "FOLLOWER"
+            },
+            {
+                "contestId": 542074,
+                "contestName": "BSDC Novice Zouk Jack-N-Jill",
+                "partnerName": null,
+                "participantId": 459923,
+                "eventId": 541940,
+                "divisionType": "RANDOM_PARTNER",
+                "role": "FOLLOWER"
+            },
+            {
+                "contestId": 542110,
+                "contestName": "Amateur Zouk Showcase Routine",
+                "partnerName": "David Phan",
+                "participantId": 459923,
+                "eventId": 541940,
+                "divisionType": "PERM_COUPLE",
+                "role": "FOLLOWER"
+            }
+    ],
     "availableStateTransitions": [
         "APPROVED",
         "CANCELLED"
@@ -120,20 +159,47 @@ Get list of available competitions
 
 ## Retrieve competitors list for specific contest
 Retrieve list of competitors for specified competition
-* Endpoint: 
+* Endpoint: `GET /eventdirector/rest/mobile/event/{event_id}/contest/{contest_id}/competitors`
 * Response:
+```json
+[
+    {
+        "firstName": "first",
+        "lastName": "last",
+        "participantName": "first last",
+        "cityAndState": "city",
+        "country": "AU",
+        "partnerName": null,
+        "partnerCity": null,
+        "partnerCountry": null,
+        "registrationDate": "2016-06-16T15:28:09.138+0000",
+        "participantId": 459923,
+        "bibNumber": 200,
+        "role": "FOLLOWER",
+        "eventName": "WCS & Zouk Champs 2017",
+        "contestName": "WSDC Novice WCS Jack-N-Jill",
+        "teamName": null,
+        "eventId": 541940,
+        "checkedIn": false,
+        "contestId": 541441,
+        "signupStatus": "PAID"
+    },
+...
+]
+```
+
+## Search for competitor
+* Endpoint: `GET /eventdirector/rest/mobile/event/{event_id}/contest/{contest_id}/search?q={search_text}`
+* Response: same as competitor list
+* Note: you can search for the part of bib number, or first name, or last name. Transliteration of cyrillic names is supported implicitly.
 
 ## Checkin competitor for specific contest
 Check in specified participant for the competition
-* Endpoint:
+* Endpoint: `GET 
 * Response:
 
 ## Checkin competitor for all available contests
 Check in specified participant for all all competitions currently in "check-in" state
-* Endpoint:
-* Response:
-
-## Search for competitor
 * Endpoint:
 * Response:
 
