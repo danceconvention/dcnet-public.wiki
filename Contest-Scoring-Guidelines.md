@@ -32,6 +32,7 @@ In general, you **SHOULD** observe the following procedure.
 * When you enter the scores, you have a floating window on the right side that shows current judge score stats.
 * After entering all scores press Save, then press Calculate.
 * For separated scoring for each gender (JnJ prelims, ProAm contests) you need to repeat this for both Leaders and Followers
+* If competitor didn't show up, you can mark him/her as **Scratch**; scratched entries are removed when you finish the round after entering scores; this option is available from the drop-down menu on the bib number
 
 ### Final rounds
 
@@ -68,4 +69,5 @@ Another option you have at your disposal is including Head Judge scores into con
 
 ### Manual callbacks
 
-In some circumstances you may want to mark competitors for callbacks  manually. You can do that using callback buttons in the right column. Manual callbacks must be set **before** the round is finished. Manual callback button is enabled only for competitors automatically scored as Alternative or Non-callback.
+In some circumstances you may want to mark competitors for callbacks  manually. You can do that using callback option in the bib drop-down menu. Manual callbacks must be set **before** the round is finished. Please note that setting manual callback also automatically resolves the tie in preliminary round. So if you have multiple ties in the last callback entries, you might want to mark all of those you need to call back as "manual callback" so it's going to be seen on printouts. This way you'll have less questions from competitors which were not called back while having the same score in preliminary round (this is not an unusual situation).
+
