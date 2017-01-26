@@ -65,7 +65,7 @@ After setting this to 7/0 you have your ties resolved.
 
 This algorithm might be tricky when in Jack-N-Jills you have natural breaks for Leaders and Followers at different positions (which is very likely to happen for huge divisions like Novice Jack-N-Jill). In this case, you **MAY** leave ties for either Leaders or Followers unresolved. Tie between Alternates and Non-Callbacks is generally more acceptable than a tie between Callbacks and Alternates.
 
-Another option you have at your disposal is including Head Judge scores into consideration (there's a separate toggle **Consider Head Judge Scores**). By default, Head Judge scores are not included (unless Head Judge is explicitly specified on the lineup for a particular round).
+Another option you have at your disposal is including Head Judge scores into consideration (there's a separate toggle **Consider Head Judge Scores**). By default, Head Judge scores are not included (unless Head Judge is explicitly specified on the lineup for a particular round, which is **NOT RECOMMENDED**).
 
 ### Manual callbacks
 
