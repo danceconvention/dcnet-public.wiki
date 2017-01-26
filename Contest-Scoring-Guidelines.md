@@ -29,6 +29,7 @@ In general, you **SHOULD** observe the following procedure.
 ### Preliminary rounds
 
 * For prelims, 1 stands for YES, 2 stands for ALT and 3 stand for NO. If the field is skipped using TAB key, it's automatically populated with NO. For ALT scores you may enter rankings - 2.1 stands for ALT1, 2.2 for ALT2 and so on.
+* You can use TAB key to navigate through columns. Skipping a cell with a TAB key automatically sets this cell to 3 (NO).
 * When you enter the scores, you have a floating window on the right side that shows current judge score stats.
 * After entering all scores press Save, then press Calculate.
 * For separated scoring for each gender (JnJ prelims, ProAm contests) you need to repeat this for both Leaders and Followers
@@ -65,7 +66,7 @@ After setting this to 7/0 you have your ties resolved.
 
 This algorithm might be tricky when in Jack-N-Jills you have natural breaks for Leaders and Followers at different positions (which is very likely to happen for huge divisions like Novice Jack-N-Jill). In this case, you **MAY** leave ties for either Leaders or Followers unresolved. Tie between Alternates and Non-Callbacks is generally more acceptable than a tie between Callbacks and Alternates.
 
-Another option you have at your disposal is including Head Judge scores into consideration (there's a separate toggle **Consider Head Judge Scores**). By default, Head Judge scores are not included (unless Head Judge is explicitly specified on the lineup for a particular round, which is **NOT RECOMMENDED**).
+Another option you have at your disposal is including Head Judge scores into consideration (there's a separate toggle **Consider Head Judge Scores**). By default, Head Judge scores are not included (unless Head Judge is explicitly specified on the lineup for a particular round, which is **NOT RECOMMENDED**). **NOTE**: if you use this option, Head Judge scores will be included for **ALL** competitors (not just tied ones). If that's undesirable, you need to use Manual Callback instead (see below).
 
 ### Manual callbacks
 
