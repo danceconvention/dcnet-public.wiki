@@ -39,7 +39,8 @@ In general, you **SHOULD** observe the following procedure.
 
 * Enter scores from each judge (info panel on the right will detect consistency errors instantly)
 * Press Calculate once you are done
-* Resolve ties with the Head Judge if there are any
+* If you encounter tied scores, re-calculate with TTB (Total Tie Break) enabled
+* If TTB doesn't help to resolve ties, consult head judge; adding head judge scores to resolve ties should be used as a last resort
 
 ## Adjusting Preliminary Rounds
 
