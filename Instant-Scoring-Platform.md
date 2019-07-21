@@ -17,7 +17,7 @@ Minumum OS requirements:
 - Android: 5.1 or higher
 - iOS: 9.0 or higher
 
-We recommend using smartphones or tablets with a screen size of 5.5" or higher for an optimal user experience. The smallest device that is guaranteed to provide correct visuals is iPhone 6/7, although it might not be suitable for large competitions.
+We recommend using smartphones or tablets with a screen size of 5.5" or bigger for an optimal user experience. The smallest device that is guaranteed to provide correct visuals is iPhone 6/7, although it might not be suitable for large competitions.
 
 ## Installation
 
