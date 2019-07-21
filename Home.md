@@ -2,6 +2,7 @@
 
 * [Event Runtime Guidelines](Event-Runtime-Guidelines)
 * [Contest Scoring Guidelines](Contest-Scoring-Guidelines)
+* [Instant Scoring Platform](Instant-Scoring-Platform)
 
 ### Documentation for developers and QA
 
