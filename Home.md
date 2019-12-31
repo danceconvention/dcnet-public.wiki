@@ -1,5 +1,6 @@
 ### Documentation for promoters
 
+* [Event Setup Guidelines](Event-Setup-Guidelines)
 * [Event Runtime Guidelines](Event-Runtime-Guidelines)
 * [Contest Scoring Guidelines](Contest-Scoring-Guidelines)
 * [Instant Scoring Platform](Instant-Scoring-Platform)
