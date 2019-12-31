@@ -4,25 +4,26 @@ This document contains important information about competitions runtime processe
 
 ## Pre-Requisites
 ### Data Consistency
-* All competitors supposed to enter competitions **MUST** have their registrations in a state allowing contest entrance (APPROVED or PAID). Use **Stats/Search** interface to detect any signups in **UNCONFIRMED** or **REGISTERED** state and fix them **BEFORE** competition.
-* For Strictly/Routine divisions all couples **MUST** be consistent (that is, contest registrations should be properly linked to each other). Use **Competitors/Couples** interface to check for inconsistent couples and fix them **BEFORE** competition.
+* All competitors supposed to enter competitions **must** have their registrations in a state allowing contest entrance (APPROVED or PAID). Use **Stats/Search** interface to detect any signups in **UNCONFIRMED** or **REGISTERED** state and fix them **before** competition.
+* For Strictly/Routine divisions all couples **must** be consistent (that is, contest registrations should be properly linked to each other). Use **Competitors/Couples** interface to check for inconsistent couples and fix them **before** competition.
 
 ### Setup
-* It is **RECOMMENDED** to have scoresperson desk in the ballroom so he/she remains in direct contact with the head judge and able to monitor the competition process closely.
-* Scoresperson desk **MUST** have proper lighting (to quickly read score sheets).
-* Fast printer with enough paper and supplementary toner cartridge **MUST** be configured before competition starts.
-* Backup Internet connection **MUST** be configured before competitions to easily switch connection when/if primary network connection fails.
+* Stable Internet connection (not necessarily a fast one, regular 3G is sufficient) is a basic infrastructure requirement.
+* It is **recommended** to have scoresperson desk in the ballroom so he/she remains in direct contact with the head judge and able to monitor the competition process closely.
+* Scoresperson desk **must** have proper lighting (to quickly read score sheets if you are using paper input).
+* Fast printer with enough paper and supplementary toner cartridge **must** be configured before competition starts.
+* Backup Internet connection **must** be configured before competitions to easily switch connection when/if primary network connection fails.
 
 ## Workflow
-In general, you **SHOULD** observe the following procedure.
-* Start contest check-in and perform the check-in. You may use mobile phones and QR code scan (recommended), or print out check-in sheets and check competitors in manually. **DON'T TRY TO SAVE TIME ON CHECK-INS**. Proper check-in ensures that everything runs smoothly later.
-* After check-in is completed, print out MC Announce and Judging Sheets for prelims round. Those who have missed check-in **SHOULD NOT** be permitted to dance (this decision is left to promoter's discretion, but adding dancers to already running preliminary round significantly complicates scores input).
-* Call out dancers in the order given by MC Announce Sheet. If genders are uneven and you have for example to add leaders from the first heat to the last one, you **SHOULD NOT** allow judges to append them to the end of scoring sheets with a different score marks. 
+In general, you **should** observe the following procedure.
+* Start contest check-in and perform the check-in. You may use mobile devices and electronic check-in (recommended), or print out check-in sheets and check competitors in manually. **Make sure to have a consistent competition check-in process**. Proper check-in ensures that everything runs smoothly later.
+* After check-in is completed, print out MC Announce and Judging Sheets for prelims round (if you are using Instant Scoring, prepare devices accordingly). Those who have missed check-in **should not** be permitted to dance (this decision is left to promoter's discretion, but adding dancers to already running preliminary round significantly complicates scores input).
+* Call out dancers in the order given by MC Announce Sheet. If genders are uneven and you have for example to add leaders from the first heat to the last one, judges **should not** append them to the end of scoring sheets with a different score marks. 
 * After the round is finished, enter scores and calculate callbacks (for prelims) or placements (for finals).
-* If there are any ties, consult Head Judge about ties resolution.
+* If there are any ties, consult Head Judge about tie resolution.
 * After everything is resolved, print out Callbacks Sheet, finish current round and proceed to the next one, starting with printing MC announce and judging sheets. For the final round, print out relative placement scores and verify them with Head Judge.
-* If you need to add dancers from the previous round to the next round manually (for example when one of callbacks didn't show up) you can do that by pressing "arrow" buttons on the right. But those buttons are disabled until you finish previous round (**Finish Round** button).
-* If you need to remove dancers from the current round, you can do that using **Edit Competitors** button before scoring.
+* If you need to add dancers from the previous round to the next round manually, you may use **Add alternate** dropdown box.
+* If you need to remove dancers from the current round, you may use **Scratch** in prelimiary rounds or **Remove** in the final rounds - those operations are available if you open the drop-down menu by clicking a bib number.
 
 ## Entering Scores
 
@@ -44,32 +45,21 @@ In general, you **SHOULD** observe the following procedure.
 
 ## Adjusting Preliminary Rounds
 
-Most likely, when scoring preliminary rounds, you are going to have ties. This is normal, especially when panel is not fully agree on several aspects/criteria.
+Most likely, when scoring preliminary rounds, you are going to have ties. This is normal, especially when the panel is not fully agree on several aspects/criteria.
 
 **Tie** in preliminary round means that normalized scores (shown on the right of scores form) matches either:
 * For couples/dancers automatically assigned CALLBACK status (green) and ALT status (blue).
-* For couples/dancers automatically assigned ALT status (blue) and NO status (black/white)
+* For couples/dancers automatically assigned ALT status (blue) and NO status (blue/orange)
 * Both of the above.
 
 General strategy here is to find at least one **natural break**. Natural break occurs between two dancers/couples with **different** normalized scores. 
 
-Tie example (initial setup is **8 callbacks** and **2 alternates**): ![Tie Example](http://monosnap.com/image/7qbkjY94EK1FHsjo9gx7LbhCcHPuR3.png)
-
-Ties occur between #8 and #9-10 (normalized score 6.24). Natural breaks occur between #7 and #8, then between #10 and #11, then between #13 and #14. Your choices there:
-* 7 callbacks with no alternates
-* 7 callbacks with 3 alternates
-* 10 callbacks with no alternates
-* 10 callbacks with 3 alternates
-
-You set callbacks/alternates overrides via callbacks/alternates override control: ![Callback/Alt override](http://monosnap.com/image/nqHKMy7iaFPBuDjVTSl6hSzEBJ1xxb.png)
-
-After setting this to 7/0 you have your ties resolved.
-
-This algorithm might be tricky when in Jack-N-Jills you have natural breaks for Leaders and Followers at different positions (which is very likely to happen for huge divisions like Novice Jack-N-Jill). In this case, you **MAY** leave ties for either Leaders or Followers unresolved. Tie between Alternates and Non-Callbacks is generally more acceptable than a tie between Callbacks and Alternates.
-
-Another option you have at your disposal is including Head Judge scores into consideration (there's a separate toggle **Consider Head Judge Scores**). By default, Head Judge scores are not included (unless Head Judge is explicitly specified on the lineup for a particular round, which is **NOT RECOMMENDED**). **NOTE**: if you use this option, Head Judge scores will be included for **ALL** competitors (not just tied ones). If that's undesirable, you need to use Manual Callback instead (see below).
+Once you found the natural break, you may set up callback/alternate overrides (for Jack & Jill competitions it can be set separately for leaders and followers).
 
 ### Manual callbacks
 
 In some circumstances you may want to mark competitors for callbacks  manually. You can do that using callback option in the bib drop-down menu. Manual callbacks must be set **before** the round is finished. Please note that setting manual callback also automatically resolves the tie in preliminary round. So if you have multiple ties in the last callback entries, you might want to mark all of those you need to call back as "manual callback" so it's going to be seen on printouts. This way you'll have less questions from competitors which were not called back while having the same score in preliminary round (this is not an unusual situation).
 
+### Using head judge scores directly
+
+This **not** a recommended (and not allowed for WSDC registry divisions). You may directly include head judge scores in the tally and re-calculate results if you don't have any other choice.
