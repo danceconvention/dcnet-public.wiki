@@ -1,4 +1,4 @@
-# REST API
+# Public REST API
 
 All API methods return JSON data, UTF-8 encoding
 
