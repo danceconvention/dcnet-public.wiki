@@ -2,6 +2,7 @@
 
 * [Event Setup Guidelines](Event-Setup-Guidelines)
 * [Event Runtime Guidelines](Event-Runtime-Guidelines)
+* [Competition Setup Guidelines](Competition-Setup-Guidelines)
 * [Contest Scoring Guidelines](Contest-Scoring-Guidelines)
 * [Instant Scoring Platform](Instant-Scoring-Platform)
 
